@@ -1,0 +1,2 @@
+### Adapted Site
+A site that is monetized by Coil, but does not have a payment pointer specified in a monetization meta tag in the head of the site. Currently, the Coil extension fires [web monetization events](https://webmonetization.org/docs/api#browser-events) on adapted sites. Some examples of adapted sites include Youtube and Twitch. Only some of the accounts on Youtube are monetized, depending on if the Youtube channel creator has registered their Youtube channel in their Coil creator account settings.
